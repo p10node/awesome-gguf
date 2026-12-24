@@ -124,6 +124,8 @@ Production-grade engines and frameworks for hosting and serving GGUF models at s
 
 - **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** — An all-in-one AI server bundling llama.cpp with KoboldAI's rich web interface.
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — The reference C/C++ inference engine created by Georgi Gerganov. Hardware acceleration across CUDA, Metal, ROCm (HIP), SYCL, Vulkan, and OpenCL.
+- **[Local-Ornith-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Ornith-35B-Apple-M4-Engine)** — Standalone MIT-licensed C++20 engine (`ggml`-free) for running `Ornith-1.5-35B-A3B` (`qwen35moe` GGUF) on 16 GB Apple Silicon M4/M5 via NVMe expert streaming and `Q6_0` Flash-GQA KV cache.
+- **[Local-Quen4-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine)** — Standalone MIT-licensed C++20 engine (`ggml`-free) for running single-file `Qwen4-35B-A3B` `Q4_K_M` (`qwen4exp` GGUF) on 16 GB Apple Silicon M4/M5 via `mlock` hot backbone and async NVMe PLE/expert streaming.
 - **[LocalAI](https://github.com/mudler/LocalAI)** — Drop-in replacement REST API compatible with OpenAI specifications for local and distributed inference.
 - **[SGLang](https://github.com/sgl-project/sglang)** — Fast serving framework for complex prompting and multi-turn workflows with a dedicated GGUF model loader.
 - **[Sonar](https://github.com/dphnAI/sonar)** (formerly Aphrodite Engine) — High-performance inference engine built on top of vLLM with CUDA GGUF kernels, tailored for creative writing and large-scale deployments.
