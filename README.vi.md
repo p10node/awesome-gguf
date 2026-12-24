@@ -124,6 +124,8 @@ Các engine hiệu năng cao dùng để triển khai và phục vụ (serving) 
 
 - **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** — Server AI all-in-one tích hợp llama.cpp cùng giao diện web phong phú của KoboldAI.
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — Cội nguồn của toàn bộ hệ sinh thái GGUF do Georgi Gerganov khởi xướng. Viết bằng C/C++, tăng tốc trên CUDA, Metal (Apple Silicon), ROCm (HIP), SYCL, Vulkan và OpenCL.
+- **[Local-Ornith-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Ornith-35B-Apple-M4-Engine)** — Engine C++20 độc lập (MIT, không phụ thuộc `ggml`) chạy `Ornith-1.5-35B-A3B` (`qwen35moe` GGUF) trên Mac Apple Silicon M4/M5 16 GB bằng streaming expert từ NVMe và KV cache `Q6_0` Flash-GQA.
+- **[Local-Quen4-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine)** — Engine C++20 độc lập (MIT, không phụ thuộc `ggml`) chạy `Qwen4-35B-A3B` `Q4_K_M` một tệp (`qwen4exp` GGUF) trên Mac Apple Silicon M4/M5 16 GB bằng `mlock` backbone nóng và streaming PLE/expert bất đồng bộ từ NVMe.
 - **[LocalAI](https://github.com/mudler/LocalAI)** — REST API thay thế tương thích chuẩn OpenAI để phục vụ suy luận cục bộ và phân tán.
 - **[SGLang](https://github.com/sgl-project/sglang)** — Framework serving tốc độ cao cho các luồng xử lý prompt phức tạp, có model loader riêng cho GGUF.
 - **[Sonar](https://github.com/dphnAI/sonar)** (tên cũ Aphrodite Engine) — Engine inference hiệu năng cao dựa trên vLLM, có kernel CUDA cho GGUF, chuyên dụng cho sáng tạo nội dung và triển khai quy mô lớn.
