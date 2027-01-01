@@ -181,6 +181,10 @@ Programmatic libraries to interact with GGUF files in your applications:
 ### Swift
 - **[llama.cpp XCFramework](https://github.com/ggml-org/llama.cpp/blob/master/build-xcframework.sh)** — Official script that builds llama.cpp as an XCFramework for iOS, macOS, visionOS, and tvOS (replaces the removed root `Package.swift`).
 
+### Blood
+
+- **[Heme](https://github.com/useCallback/heme)** — Machine learning library written in Blood that loads GGUF models, including llama.cpp K-quants, and runs LLaMA-family models on the CPU.
+
 ---
 
 ## 🌐 Model Hubs & Top Quantizers
