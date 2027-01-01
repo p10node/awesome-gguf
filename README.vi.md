@@ -181,6 +181,10 @@ Thư viện tích hợp GGUF vào các dự án phần mềm theo từng ngôn n
 ### Swift
 - **[llama.cpp XCFramework](https://github.com/ggml-org/llama.cpp/blob/master/build-xcframework.sh)** — Script chính thức build llama.cpp thành XCFramework cho iOS, macOS, visionOS và tvOS (thay thế file `Package.swift` đã bị gỡ bỏ).
 
+### Blood
+
+- **[Heme](https://github.com/useCallback/heme)** — Thư viện học máy viết bằng Blood, nạp được mô hình GGUF (gồm K-quants của llama.cpp) và chạy các mô hình họ LLaMA trên CPU.
+
 ---
 
 ## 🌐 Kho tải Model & Top Quantizers
